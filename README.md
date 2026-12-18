@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.34** — 2026-12-17
+  - If KVRNL bans an account or PC and asks for removal, FitMaker shows a notice and then uninstalls itself from that PC.
+  - Your own designs, exports and other files are never touched.
+
 **v1.0.33** — 2026-12-17
   - License checks, usage reports and bug reports now go to KVRNL's own home at kvrnl.io.
   - Releasing a PC from your account now takes effect at the app's next regular check, within a few minutes.
@@ -88,15 +92,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Reports never include your designs, your images, or any file or design names. They're only sent from an activated copy, and if you're offline they wait until you're back online.
   - You're in control: switch usage and error reports off anytime in Settings, under Help & support. Switching them off also deletes anything still waiting to be sent.
   - The activation screen now explains what FitMaker sends and where to turn it off.
-
-**v1.0.29** — 2026-09-25
-  - Fixed: at some window sizes your exported design came out one pixel too small, which the game can refuse to load. Exports are now always the exact size the game expects.
-  - The Classic Tee is made for the male character, so FitMaker now keeps it on Male. Exporting it for the female character gave a broken result in-game.
-  - Fixed: typing a full colour code like #8A1A1A into the colour box no longer gets changed while you type.
-  - If your design can't be built into the garment, FitMaker now tells you and saves your colourways as images, instead of saying the export finished.
-  - Updates now wait until an export or engine setup has finished, instead of restarting FitMaker in the middle of it.
-  - Engine setup is more reliable: a stalled download now stops with a clear message, and a setup that was interrupted halfway is noticed and done again properly.
-  - Smaller fixes: the 3D preview always shows the colourway you picked last, logos can't be dragged off the fabric and lost, and very large images get a clear message instead of slowing the app down.
 
 Full history → **[kvrnl.io/changelog/fitmaker](https://kvrnl.io/changelog/fitmaker/)**
 
