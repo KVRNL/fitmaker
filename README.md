@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.33** — 2026-12-17
+  - License checks, usage reports and bug reports now go to KVRNL's own home at kvrnl.io.
+  - Releasing a PC from your account now takes effect at the app's next regular check, within a few minutes.
+
 **v1.0.32** — 2026-09-26
   - Security: FitMaker now checks itself every time it starts and won't open if its files have been tampered with. Nothing on your PC is changed or removed.
   - Privacy: bug reports you send from Settings no longer include your Windows user name, and the technical details attached to them have your folders and names removed.
@@ -93,14 +97,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Updates now wait until an export or engine setup has finished, instead of restarting FitMaker in the middle of it.
   - Engine setup is more reliable: a stalled download now stops with a clear message, and a setup that was interrupted halfway is noticed and done again properly.
   - Smaller fixes: the 3D preview always shows the colourway you picked last, logos can't be dragged off the fabric and lost, and very large images get a clear message instead of slowing the app down.
-
-**v1.0.28** — 2026-09-25
-  - The activation screen is redesigned. It walks you through getting your free key step by step: create a free KVRNL account, click Get FitMaker on its page, then copy your key from your account page. Each step has its own button, so it's easy even if you downloaded FitMaker from somewhere other than kvrnl.io.
-  - Pasting your key is easier: there's a Paste button, right-click paste works, and extra spaces or line breaks picked up while copying are cleaned up for you.
-  - When something is wrong with a key, the message now says exactly what to do, with a button that takes you straight to the fix, like releasing your key from an old PC.
-  - On a slow connection, FitMaker now shows a Checking your license screen when it starts instead of a blank wait.
-  - Your license is better protected. It stays tied to your own PC, and FitMaker can't be used until it's activated.
-  - Fixed: an update could restart FitMaker while you were typing your key, and pressing Enter several times could send your key more than once.
 
 Full history → **[kvrnl.io/changelog/fitmaker](https://kvrnl.io/changelog/fitmaker/)**
 
