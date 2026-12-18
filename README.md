@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.35** — 2026-12-18
+  - When an export fails, the message now points you to the right place in Settings to send us a report.
+  - Clearer wording in Settings and About about the helper that builds your clothing files, so it's plain that FitMaker sets it up and runs it for you.
+
 **v1.0.34** — 2026-12-17
   - If KVRNL bans an account or PC and asks for removal, FitMaker shows a notice and then uninstalls itself from that PC.
   - Your own designs, exports and other files are never touched.
@@ -86,12 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.31** — 2026-09-26
   - Fixed: on PCs that can't show 3D graphics, for example with an older graphics card, over remote desktop, or with graphics acceleration turned off, FitMaker no longer stops working. The 3D preview now says it isn't available on that PC, and everything else, including exports, works as normal.
   - Usage reports now describe your PC more accurately, like your Windows version, your real screen resolution and your graphics card, so problems on particular setups are easier to spot. As before, you can turn reports off in Settings, under Help & support.
-
-**v1.0.30** — 2026-09-25
-  - New: FitMaker can now send usage and error reports, for example when an export finishes or fails, when engine setup runs into trouble, or when the app crashes. That way problems get found and fixed faster.
-  - Reports never include your designs, your images, or any file or design names. They're only sent from an activated copy, and if you're offline they wait until you're back online.
-  - You're in control: switch usage and error reports off anytime in Settings, under Help & support. Switching them off also deletes anything still waiting to be sent.
-  - The activation screen now explains what FitMaker sends and where to turn it off.
 
 Full history → **[kvrnl.io/changelog/fitmaker](https://kvrnl.io/changelog/fitmaker/)**
 
