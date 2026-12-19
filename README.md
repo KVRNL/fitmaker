@@ -71,6 +71,16 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.36** — 2026-12-18
+  - A fresh new look that matches the other KVRNL apps.
+  - Settings is now one window: General, Engine, Updates, Account, Help & support and About.
+  - FitMaker can now start with Windows. It's off until you turn it on in Settings.
+  - Updates now shows what changed in the five newest versions.
+  - Account shows your license status, and you can copy your key or this PC's ID.
+  - Reporting a problem now lets you say what kind it is and how serious, and choose whether to include technical details.
+  - Clearer messages when activation or an export doesn't work.
+  - FitMaker starts more reliably: if one part of the window has trouble loading, the app still opens and still updates itself.
+
 **v1.0.35** — 2026-12-18
   - When an export fails, the message now points you to the right place in Settings to send us a report.
   - Clearer wording in Settings and About about the helper that builds your clothing files, so it's plain that FitMaker sets it up and runs it for you.
@@ -86,10 +96,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.32** — 2026-09-26
   - Security: FitMaker now checks itself every time it starts and won't open if its files have been tampered with. Nothing on your PC is changed or removed.
   - Privacy: bug reports you send from Settings no longer include your Windows user name, and the technical details attached to them have your folders and names removed.
-
-**v1.0.31** — 2026-09-26
-  - Fixed: on PCs that can't show 3D graphics, for example with an older graphics card, over remote desktop, or with graphics acceleration turned off, FitMaker no longer stops working. The 3D preview now says it isn't available on that PC, and everything else, including exports, works as normal.
-  - Usage reports now describe your PC more accurately, like your Windows version, your real screen resolution and your graphics card, so problems on particular setups are easier to spot. As before, you can turn reports off in Settings, under Help & support.
 
 Full history → **[kvrnl.io/changelog/fitmaker](https://kvrnl.io/changelog/fitmaker/)**
 
